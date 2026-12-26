@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#082b58" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23082b58'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Arial' font-size='22' font-weight='700' fill='white'%3E18%3C/text%3E%3C/svg%3E" />
+    <title>Age Demo | 18+ QR</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Age Demo home">
+        <span class="brand-mark" aria-hidden="true">18</span>
+        <span class="brand-name">Age <strong>Demo</strong></span>
+      </a>
+      <span class="topbar-label">Unofficial demonstration</span>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Digital age card</p>
+          <h1>Demo confirmation: 18+</h1>
+          <p class="intro">
+            Scan the QR code to open a simple demonstration result.
+            This is not an official government document or identity verification.
+          </p>
+        </div>
+      </section>
+
+      <section class="card-grid" aria-label="Demo card">
+        <article class="identity-card">
+          <div class="card-header">
+            <span>DEMO AGE CARD</span>
+            <span class="status"><span aria-hidden="true"></span> 18+</span>
+          </div>
+
+          <div class="card-body">
+            <div class="profile">
+              <div class="avatar" aria-label="Demo profile icon">
+                <svg viewBox="0 0 80 80" role="img" aria-label="Person icon">
+                  <circle cx="40" cy="29" r="15"></circle>
+                  <path d="M14 68c2-15 12-23 26-23s24 8 26 23"></path>
+                </svg>
+              </div>
+              <div>
+                <p class="holder-label">Age status</p>
+                <p class="holder-name">18+ confirmed</p>
+                <p class="holder-meta">Demonstration only</p>
+              </div>
+            </div>
+
+            <div class="qr-panel">
+              <div id="qr-code" role="img" aria-label="QR code for the 18+ demonstration"></div>
+              <p>Scan to verify demo</p>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span>Not a real identity document</span>
+            <span id="demo-date"></span>
+          </div>
+        </article>
+
+        <aside class="notice">
+          <h2>What this demo proves</h2>
+          <p>It only proves that a demonstration page was opened.</p>
+          <ul>
+            <li>No personal identity is stored</li>
+            <li>No age certificate is issued</li>
+            <li>No official record is checked</li>
+          </ul>
+        </aside>
+      </section>
+    </main>
+
+    <footer>
+      <p>Unofficial 18+ QR demonstration</p>
+    </footer>
+
+    <script src="vendor/qrcode.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
